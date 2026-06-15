@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>三维态势</title><link rel="stylesheet" href="/css/app.css"></head>
+<body data-page="visualization">
+<header class="topbar"><a href="/">系统首页</a><nav><a href="/oow">OOW</a><a href="/captain">船长</a><a href="/technician">技术员</a><a href="/scenarios">态势历史</a><a href="/logout">退出</a></nav></header>
+<main class="viz-layout">
+    <section class="viz-panel">
+        <h1>三维航行态势</h1>
+        <label class="viz-history-label" for="scenarioSelect">历史状态回溯</label>
+        <select id="scenarioSelect">
+            <option value="">当前最新态势</option>
+        </select>
+        <h2>典型航行情景</h2>
+        <div class="viz-actions" id="demoScenarioButtons"></div>
+        <h2>建议航线</h2>
+        <div id="routeInfo"></div>
+        <div id="sceneInfo"></div>
+        <section class="bathymetry-panel" id="bathymetryControlPanel">
+            <h2>水下深度</h2>
+            <label class="bathymetry-toggle" for="bathymetryToggle">
+                <input id="bathymetryToggle" type="checkbox" checked>
+                <span>显示海底地形</span>
+            </label>
+            <label class="bathymetry-slider-label" for="bathymetrySeaLevel">
+                海平面对比层
+                <input id="bathymetrySeaLevel" type="range" min="-120" max="40" step="1" value="0">
+            </label>
+            <div class="bathymetry-slider-meta">
+                <span>0 m</span>
+                <strong id="bathymetrySeaLevelValue">0 m</strong>
+            </div>
+            <p id="bathymetryStatus">等待水深数据...</p>
+        </section>
+    </section>
+    <div class="scene-stage" id="sceneStage">
+        <canvas id="sceneCanvas"></canvas>
+        <div class="bathymetry-legend" id="bathymetryLegend" hidden>
+            <span class="bathymetry-legend-title">水深</span>
+            <div class="bathymetry-legend-scale">
+                <div class="bathymetry-legend-bar"></div>
+                <div class="bathymetry-legend-ticks" id="bathymetryLegendTicks"></div>
+            </div>
+        </div>
+    </div>
+</main>
+<script src="/js/app.js"></script>
+<script src="/js/vendor/three.min.js"></script>
+<script src="/js/visualization.js"></script>
+</body>
+</html>

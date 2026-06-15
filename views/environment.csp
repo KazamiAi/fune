@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>环境对象</title><link rel="stylesheet" href="/css/app.css"></head>
+<body data-page="environment">
+<header class="topbar"><a href="/">系统首页</a><nav><a href="/technician">航海技术员</a><a href="/visualization">三维态势</a><a href="/logout">退出</a></nav></header>
+<main class="shell dashboard">
+    <section class="page-head"><h1>环境对象数据</h1></section>
+    <section class="workbench-photo environment-photo" aria-label="海上环境对象背景">
+        <div><strong>海图与环境对象</strong><span>桥梁、水深、岸线和障碍物共同约束安全航行。</span></div>
+    </section>
+    <section>
+        <h2>本次随机态势</h2>
+        <div class="metrics" id="environmentScenePanel"></div>
+    </section>
+    <section class="two-column">
+        <div class="panel">
+            <h2>目标船数据</h2>
+            <table>
+                <thead><tr><th>MMSI</th><th>船名</th><th>类型</th><th>来源</th><th>航向</th><th>航速</th></tr></thead>
+                <tbody id="environmentTargetRows"></tbody>
+            </table>
+        </div>
+        <div class="panel">
+            <h2>环境约束与风险</h2>
+            <table>
+                <thead><tr><th>对象</th><th>会遇/约束</th><th>DCPA</th><th>TCPA</th><th>建议</th></tr></thead>
+                <tbody id="environmentRiskRows"></tbody>
+            </table>
+        </div>
+    </section>
+    <section>
+        <h2>传感器与海图状态</h2>
+        <div id="environmentSensorCards" class="check-grid"></div>
+    </section>
+</main>
+<script src="/js/app.js"></script>
+</body>
+</html>

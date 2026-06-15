@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>态势历史</title>
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body data-page="scenarios">
+<header class="topbar">
+    <a href="/">系统首页</a>
+    <nav><a href="/visualization">三维态势</a><a href="/logout">退出</a></nav>
+</header>
+<main class="shell dashboard">
+    <section class="page-head">
+        <div>
+            <h1>态势历史数据</h1>
+            <p>每次登录生成的船舶航行态势 JSON 均保存于 MySQL scenario 表，可用于历史回放。</p>
+        </div>
+    </section>
+    <section>
+        <h2>历史场景</h2>
+        <table>
+            <thead><tr><th>ID</th><th>场景名称</th><th>登录用户</th><th>角色</th><th>生成时间</th><th>操作</th></tr></thead>
+            <tbody id="scenarioRows"></tbody>
+        </table>
+    </section>
+</main>
+<script src="/js/app.js"></script>
+</body>
+</html>

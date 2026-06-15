@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>注册 - 智能船舶航行态势辅助决策系统</title>
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<main class="auth-shell">
+    <section class="auth-photo register-photo" aria-hidden="true">
+        <div class="auth-photo-caption">多角色协同 · 船舶安全决策</div>
+    </section>
+    <section class="auth-card">
+        <h1>注册用户</h1>
+        <p>注册后系统会根据角色限制可访问页面和可执行操作。</p>
+        <form method="post" action="/register">
+            <label>用户名<input name="username" required autocomplete="username"></label>
+            <label>姓名<input name="display_name" required></label>
+            <label>密码<input name="password" type="password" required autocomplete="new-password"></label>
+            <label>角色
+                <select name="role_type" required>
+                    <option value="OOW">值班驾驶员 OOW</option>
+                    <option value="CAPTAIN">船长</option>
+                    <option value="TECHNICIAN">航海技术员</option>
+                </select>
+            </label>
+            <button class="primary">注册并登录</button>
+        </form>
+        <p class="auth-link">已有账号？<a href="/login">返回登录</a></p>
+    </section>
+</main>
+</body>
+</html>

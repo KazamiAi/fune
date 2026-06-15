@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>避碰决策</title><link rel="stylesheet" href="/css/app.css"></head>
+<body data-page="risks">
+<header class="topbar"><a href="/">系统首页</a><nav><a href="/oow">OOW</a><a href="/visualization">三维态势</a><a href="/logout">退出</a></nav></header>
+<main class="shell dashboard">
+    <section class="page-head"><div><h1>避碰决策</h1><p>C++ 后端计算 DCPA、TCPA、会遇类型与建议动作。</p></div><button class="primary" onclick="recalculateRisks()">重新计算风险</button></section>
+    <section class="workbench-photo risk-photo" aria-label="避碰风险研判背景">
+        <div><strong>碰撞风险研判</strong><span>DCPA/TCPA、会遇类型与建议动作统一展示。</span></div>
+    </section>
+    <section>
+        <h2>风险态势总览</h2>
+        <div class="metrics" id="riskSummaryPanel"></div>
+    </section>
+    <section><div id="riskCards" class="stack"></div></section>
+    <section>
+        <h2>处置日志</h2>
+        <div id="decisionLog" class="log-list"></div>
+    </section>
+</main>
+<script src="/js/app.js"></script>
+</body>
+</html>

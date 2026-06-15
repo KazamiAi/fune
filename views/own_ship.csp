@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>本船数据</title><link rel="stylesheet" href="/css/app.css"></head>
+<body data-page="ownShip">
+<header class="topbar"><a href="/">系统首页</a><nav><a href="/oow">OOW</a><a href="/risks">避碰决策</a><a href="/logout">退出</a></nav></header>
+<main class="shell dashboard">
+    <section class="page-head"><h1>本船动态数据</h1></section>
+    <section class="workbench-photo data-photo" aria-label="本船航行数据背景">
+        <div><strong>本船航行参数</strong><span>航向、航速、舵角与吃水数据进入辅助决策计算。</span></div>
+    </section>
+    <section class="two-column">
+        <form class="panel" method="post" action="/api/own-ship/save">
+            <h2>录入本船状态</h2>
+            <label>经度<input name="longitude" type="number" step="0.000001" required></label>
+            <label>纬度<input name="latitude" type="number" step="0.000001" required></label>
+            <label>航向<input name="heading" type="number" step="0.01" required></label>
+            <label>航速<input name="speed" type="number" step="0.01" required></label>
+            <label>舵角<input name="rudder_angle" type="number" step="0.01" required></label>
+            <label>吃水<input name="draft" type="number" step="0.01" required></label>
+            <button class="primary">保存</button>
+        </form>
+        <div class="panel"><h2>最新状态</h2><div id="ownShipPanel" class="metrics"></div></div>
+    </section>
+</main>
+<script src="/js/app.js"></script>
+</body>
+</html>

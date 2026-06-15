@@ -1,0 +1,28 @@
+{
+  "listeners": [
+    {
+      "address": "0.0.0.0",
+      "port": 8080
+    }
+  ],
+  "app": {
+    "number_of_threads": 4,
+    "document_root": "./static",
+    "upload_path": "./uploads",
+    "view_path": "./views"
+  },
+  "db_clients": [
+    {
+      "name": "default",
+      "rdbms": "mysql",
+      "host": "127.0.0.1",
+      "port": 3306,
+      "dbname": "mass_navigation",
+      "user": "root",
+      "passwd": "password",
+      "is_fast": false,
+      "number_of_connections": 4,
+      "timeout": 5.0
+    }
+  ]
+}

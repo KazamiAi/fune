@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>智能船舶航行态势辅助决策系统</title>
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header class="topbar">
+    <div>
+        <strong>智能船舶航行态势三维可视化与辅助决策系统</strong>
+    </div>
+    <nav>
+        <a href="/oow">OOW</a>
+        <a href="/captain">船长</a>
+        <a href="/technician">技术员</a>
+        <a href="/visualization">三维态势</a>
+        <a href="/scenarios">态势历史</a>
+        <a href="/logout">退出</a>
+    </nav>
+</header>
+<main class="shell">
+    <section class="hero">
+        <h1>航行态势与辅助决策中枢</h1>
+        <p>面向值班驾驶员、船长与航海技术员，集中展示目标船、碰撞风险、避碰建议、传感器状态和三维态势。</p>
+    </section>
+    <section class="image-hero home-photo" aria-label="大型船舶航行场景">
+        <div>
+            <strong>实时感知 · 碰撞风险 · 角色协同</strong>
+            <span>以真实航行图像作为系统背景，突出智能航行业务场景。</span>
+        </div>
+    </section>
+    <section>
+        <h2>航行风险等级看板</h2>
+        <div class="metrics" id="riskSummaryPanel"></div>
+    </section>
+    <section class="role-grid">
+        <a class="role-card" href="/oow">
+            <span class="role-tag">OOW</span>
+            <h2>值班驾驶员工作台</h2>
+            <p>监控态势图，确认或驳回避碰建议。</p>
+        </a>
+        <a class="role-card danger" href="/captain">
+            <span class="role-tag">CAPTAIN</span>
+            <h2>船长工作台</h2>
+            <p>查看紧迫危险，执行人工接管并评估系统表现。</p>
+        </a>
+        <a class="role-card service" href="/technician">
+            <span class="role-tag">TECH</span>
+            <h2>航海技术员工作台</h2>
+            <p>维护传感器、校准记录与设备状态。</p>
+        </a>
+    </section>
+</main>
+<script src="/js/app.js"></script>
+</body>
+</html>

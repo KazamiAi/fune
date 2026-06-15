@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-label="Marine dashboard background">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f7fb"/>
+      <stop offset="100%" stop-color="#dce9f3"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity=".12"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1200" fill="url(#bg)"/>
+  <path d="M-40 188C177 148 321 252 552 214C760 180 846 101 1040 128C1225 154 1361 258 1642 196" fill="none" stroke="#38bdf8" stroke-opacity=".16" stroke-width="3" stroke-dasharray="8 10"/>
+  <path d="M-40 273C174 236 307 320 530 298C756 276 883 176 1078 196C1246 214 1385 311 1642 256" fill="none" stroke="#0f766e" stroke-opacity=".12" stroke-width="2.5"/>
+  <path d="M-12 919C157 854 264 1002 484 954C677 913 798 817 983 852C1173 887 1308 1007 1605 929V1200H-12Z" fill="#b9d5e6" opacity=".35"/>
+  <path d="M-12 963C174 922 262 1010 462 989C677 967 810 886 999 911C1194 938 1316 1025 1605 973" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="3"/>
+  <g opacity=".18">
+    <circle cx="1316" cy="248" r="210" fill="#ffffff"/>
+    <circle cx="1316" cy="248" r="142" fill="#bae6fd"/>
+    <circle cx="1316" cy="248" r="82" fill="#f8fafc"/>
+  </g>
+  <g opacity=".16" fill="none" stroke="#2563eb">
+    <path d="M1128 160l146 74-38 202-206 25-85-165 98-136z" stroke-width="2"/>
+    <path d="M955 296h352" stroke-width="1.5" stroke-dasharray="6 8"/>
+    <path d="M1128 160l-85 136 60 140 171-202z" stroke-width="1"/>
+  </g>
+  <g opacity=".22">
+    <path d="M242 793l118-58 93 42 18 111-118 58-93-42z" fill="#ffffff"/>
+    <path d="M242 793l118-58 93 42-118 58z" fill="#c7e9f7"/>
+    <path d="M335 835l118-58 18 111-118 58z" fill="#9bc9dc"/>
+  </g>
+  <g opacity=".15" fill="url(#wave)">
+    <rect x="86" y="148" width="284" height="184" rx="22"/>
+    <rect x="424" y="386" width="244" height="144" rx="18"/>
+    <rect x="1107" y="558" width="318" height="180" rx="24"/>
+  </g>
+</svg>

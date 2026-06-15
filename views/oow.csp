@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OOW 工作台</title>
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body data-page="oow">
+<header class="topbar">
+    <a href="/">系统首页</a>
+    <nav><a href="/ships/own">本船</a><a href="/ships/targets">目标船</a><a href="/risks">避碰决策</a><a href="/visualization">三维态势</a><a href="/logout">退出</a></nav>
+</header>
+<main class="shell dashboard">
+    <section class="page-head">
+        <div>
+            <h1>值班驾驶员 OOW</h1>
+            <p>监控系统输出的态势图，确认避碰建议的合理性。</p>
+        </div>
+        <button class="primary" onclick="recalculateRisks()">重新计算风险</button>
+    </section>
+    <section class="workbench-photo oow-photo" aria-label="驾驶台态势监控画面">
+        <div>
+            <strong>驾驶台态势监控</strong>
+            <span>AIS、雷达、航迹与避碰建议集中呈现。</span>
+        </div>
+    </section>
+    <section>
+        <h2>典型航行情景</h2>
+        <div class="actions" id="demoScenarioButtons"></div>
+    </section>
+    <section>
+        <h2>风险态势总览</h2>
+        <div class="metrics" id="riskSummaryPanel"></div>
+    </section>
+    <section class="metrics" id="ownShipPanel"></section>
+    <section>
+        <h2>多源目标融合演示</h2>
+        <div id="fusionPanel" class="fusion-grid"></div>
+    </section>
+    <section class="two-column">
+        <div>
+            <h2>目标船态势</h2>
+            <table><thead><tr><th>MMSI</th><th>船名</th><th>航向</th><th>航速</th><th>来源</th></tr></thead><tbody id="targetShipRows"></tbody></table>
+        </div>
+        <div>
+            <h2>避碰建议确认</h2>
+            <div id="riskCards" class="stack"></div>
+        </div>
+    </section>
+    <section>
+        <h2>处置日志</h2>
+        <div id="decisionLog" class="log-list"></div>
+    </section>
+</main>
+<script src="/js/app.js"></script>
+</body>
+</html>

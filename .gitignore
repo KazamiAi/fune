@@ -1,0 +1,30 @@
+# Build outputs
+build/
+build-*/
+artifacts/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Binary and intermediate outputs
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.pdb
+*.obj
+*.o
+*.out
+
+# Logs and session leftovers
+*.log
+*.cookies
+curl_cookies.txt
+
+# Local configuration
+config.json
+*.user
+*.suo
+.vs/

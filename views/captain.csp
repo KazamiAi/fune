@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>船长工作台</title>
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body data-page="captain">
+<header class="topbar">
+    <a href="/">系统首页</a>
+    <nav><a href="/visualization">三维态势</a><a href="/logout">退出</a></nav>
+</header>
+<main class="shell dashboard">
+    <section class="page-head">
+        <div>
+            <h1>船长工作台</h1>
+            <p>紧迫危险时越过系统直接接管控制权，并评估系统表现。</p>
+        </div>
+    </section>
+    <section class="workbench-photo captain-photo" aria-label="船长决策与驾驶台场景">
+        <div>
+            <strong>紧迫危险接管</strong>
+            <span>聚焦高风险目标、人工接管与系统表现评估。</span>
+        </div>
+    </section>
+    <section>
+        <h2>风险态势总览</h2>
+        <div class="metrics" id="riskSummaryPanel"></div>
+    </section>
+    <section>
+        <h2>高风险与紧迫危险</h2>
+        <div id="captainRiskCards" class="stack"></div>
+    </section>
+    <section>
+        <h2>结构化建议</h2>
+        <p>汇总 OOW 在当前三维态势下形成的结构化建议，可统一进入三维态势页面查看并播放公共推演。</p>
+        <div id="recommendationCards" class="stack"></div>
+    </section>
+    <section>
+        <h2>处置日志</h2>
+        <div id="decisionLog" class="log-list"></div>
+    </section>
+</main>
+<script src="/js/app.js"></script>
+</body>
+</html>

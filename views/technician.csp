@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>航海技术员工作台</title>
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body data-page="technician">
+<header class="topbar">
+    <a href="/">系统首页</a>
+    <nav><a href="/environment">环境对象</a><a href="/visualization">三维态势</a><a href="/logout">退出</a></nav>
+</header>
+<main class="shell dashboard">
+    <section class="page-head">
+        <div>
+            <h1>航海技术员</h1>
+            <p>负责系统日常校准、传感器清洁维护与状态记录。</p>
+        </div>
+    </section>
+    <section class="workbench-photo technician-photo" aria-label="船舶维护与传感器检修场景">
+        <div>
+            <strong>传感器维护校准</strong>
+            <span>记录 AIS、雷达、摄像头、LiDAR 与 ECDIS 的维护状态。</span>
+        </div>
+    </section>
+    <section class="two-column">
+        <form class="panel" method="post" action="/api/sensors/save">
+            <h2>新增传感器</h2>
+            <label>名称<input name="name" required></label>
+            <label>类型<input name="sensor_type" placeholder="AIS/Radar/Camera/LiDAR/ECDIS" required></label>
+            <label>安装位置<input name="install_position" required></label>
+            <label>状态<input name="status" value="正常" required></label>
+            <button class="primary">保存</button>
+        </form>
+        <form class="panel" method="post" action="/api/sensors/maintenance">
+            <h2>维护/校准记录</h2>
+            <label>传感器ID<input name="sensor_id" type="number" required></label>
+            <label>类型<select name="maintenance_type"><option>维护</option><option>校准</option><option>清洁</option></select></label>
+            <label>内容<textarea name="content" required></textarea></label>
+            <label>操作人<input name="operator_name" value="航海技术员" required></label>
+            <button class="primary">记录</button>
+        </form>
+    </section>
+    <section>
+        <h2>传感器状态</h2>
+        <table><thead><tr><th>ID</th><th>名称</th><th>类型</th><th>位置</th><th>状态</th><th>最近校准</th><th>最近维护</th></tr></thead><tbody id="sensorRows"></tbody></table>
+    </section>
+    <section class="page-head">
+        <div>
+            <h2>传感器状态自检与告警</h2>
+            <p>AIS、雷达、摄像头、LiDAR 与 ECDIS 的课程演示版自检结果。</p>
+        </div>
+        <button class="primary" type="button" onclick="runSensorCheck()">执行系统自检</button>
+    </section>
+    <section>
+        <div id="sensorCheckPanel" class="check-grid"></div>
+    </section>
+</main>
+<script src="/js/app.js"></script>
+</body>
+</html>
